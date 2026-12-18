@@ -11,6 +11,6 @@ on:
 
 jobs:
   deploy_on_prod:
-    uses: pagopa/dx/.github/workflows/legacy_code_review.yaml@main
+    uses: pagopa/dx/.github/workflows/legacy_code_review.yaml@d2ad542b1eaa148b085191b7c7475eb90596967c # main
     name: Code Review
     secrets: inherit

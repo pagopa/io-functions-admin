@@ -5,7 +5,7 @@ on:
 
 jobs:
   deploy_on_prod:
-    uses: pagopa/dx/.github/workflows/legacy_publish_sdk.yaml@main
+    uses: pagopa/dx/.github/workflows/legacy_publish_sdk.yaml@d2ad542b1eaa148b085191b7c7475eb90596967c # main
     name: Publish SDK on PROD
     secrets: inherit
     with:
